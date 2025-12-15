@@ -1,0 +1,8 @@
+import java.util.Scanner;
+public class task2{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        String A ="Hello";
+        System.out.println(A);
+    }
+}
